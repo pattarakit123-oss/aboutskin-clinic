@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>about skin | คลินิกผิวพรรณพรีเมียม</title>
+    <meta name="description" content="about skin - คลินิกดูแลผิวพรรณ สเต็มเซลล์ และโปรแกรมเพื่อความงามแบบครบวงจร">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body { font-family: 'Noto Sans Thai', 'Outfit', sans-serif; }
+        .brand-logo, .eyebrow { font-family: 'Outfit', sans-serif; }
+        /* Add minimal styles for new sections */
+        .team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 3rem; }
+        .team-member { text-align: center; }
+        .team-img { width: 100%; aspect-ratio: 3/4; background: var(--clr-nude); border-radius: var(--radius-md); object-fit: cover; margin-bottom: 1rem; }
+        
+        .testimonial-slider { display: flex; gap: 2rem; overflow-x: auto; padding-bottom: 2rem; scroll-snap-type: x mandatory; margin-top: 3rem;}
+        .testimonial-card { flex: 0 0 350px; background: var(--clr-white); padding: 2rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); scroll-snap-align: start; border: 1px solid rgba(0,0,0,0.05); }
+        .testimonial-card p { font-style: italic; color: var(--clr-text); }
+        .author { margin-top: 1.5rem; display: flex; align-items: center; gap: 1rem; }
+        .author-img { width: 45px; height: 45px; border-radius: 50%; background: var(--clr-warm-grey); }
+        .author-info h5 { margin-bottom: 0px; font-size: 1rem;}
+        .author-info p { margin-bottom: 0px; font-size: 0.8rem; color: var(--clr-text-light); font-style: normal; }
+
+        .faq-container { max-width: 800px; margin: 3rem auto 0; }
+        .faq-item { border-bottom: 1px solid rgba(0,0,0,0.1); padding: 1.5rem 0; }
+        .faq-question { font-weight: 500; color: var(--clr-charcoal); font-size: 1.1rem; margin-bottom: 0.5rem; }
+        .faq-answer { color: var(--clr-text-light); }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="brand-logo">about skin.</a>
+            <nav class="nav-menu">
+                <a href="#services" class="nav-link">บริการของเรา</a>
+                <a href="#team" class="nav-link">ทีมแพทย์</a>
+                <a href="#consultation" class="nav-link highlight">ประเมินปัญหาผิว AI</a>
+                <a href="#reviews" class="nav-link">รีวิว</a>
+                <a href="#booking" class="btn btn-primary btn-sm">จองคิว / ปรึกษา</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content fade-in-up">
+                <h1>เผยผิวสวย<br>ในแบบที่คุณเป็น</h1>
+                <p>สัมผัสนวัตกรรมสเต็มเซลล์ และโปรแกรมดูแลผิวระดับการแพทย์ที่ออกแบบมาเพื่อคุณโดยเฉพาะ คืนความอ่อนเยาว์อย่างเป็นธรรมชาติ</p>
+                <div class="hero-actions">
+                    <a href="#booking" class="btn btn-primary">วางแผนการรักษากับเรา</a>
+                    <a href="#consultation" class="btn btn-text">ตรวจวิเคราะห์ผิว &rarr;</a>
+                </div>
+            </div>
+            <div class="hero-image fade-in">
+                <img src="hero_skin_clinic_1774771765195.png" alt="Premium Skin Care" style="width:100%; height:100%; object-fit:cover; border-radius:var(--radius-lg); box-shadow:var(--shadow-md);">
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section bg-light-beige">
+            <div class="section-container">
+                <div class="section-header text-center fade-in-up">
+                    <span class="eyebrow">Our Expertise</span>
+                    <h2>โปรแกรมดูแลและฟื้นฟูผิว</h2>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <img src="service_skincare_1774774316986.png" class="sc-img" alt="สกินแคร์" style="object-fit: cover; width: 100%;">
+                        <h3>คลินิคคัล สกินแคร์</h3>
+                        <p>จัดการปัญหาสิว ฝ้า กระ รอยดำ-แดง และริ้วรอยลึก อย่างตรงจุดด้วยเวชภัณฑ์คุณภาพและเครื่องมือแพทย์ที่ทันสมัย</p>
+                    </div>
+                    <div class="service-card">
+                        <img src="hero_skin_clinic_1774771765195.png" class="sc-img" alt="สเต็มเซลล์" style="object-fit: cover; width: 100%;">
+                        <h3>เทคโนโลยีสเต็มเซลล์</h3>
+                        <p>ศาสตร์แห่งการชะลอวัย ฟื้นฟูเซลล์ผิวล้ำลึกระดับ DNA เพื่อผิวอิ่มฟู สว่างกระจ่างใส และสุขภาพดีจากภายใน</p>
+                    </div>
+                    <div class="service-card">
+                        <img src="clinic_procedure_1774772716710.png" class="sc-img" alt="ปรับรูปหน้า" style="object-fit: cover; width: 100%;">
+                        <h3>หัตถการปรับรูปหน้า</h3>
+                        <p>Botox, Filler และทรีตเมนต์ยกกระชับ ปรับโครงหน้าให้ดูสมดุล ดึงความงามตามธรรมชาติของคุณออกมาอย่างปลอดภัย</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skin Check Feature -->
+        <section id="consultation" class="section bg-white">
+            <div class="section-container split-layout">
+                <div class="split-text fade-in-up">
+                    <span class="eyebrow">Digital Clinic</span>
+                    <h2>ประเมินปัญหาผิวอัจฉริยะ</h2>
+                    <p>บริการประเมินผิวเบื้องต้นด้วย AI เพียงอัปโหลดรูปภาพใบหน้า ระบบจะวิเคราะห์ปัญหาผิวและคัดสรรโปรแกรมการรักษาที่ตรงกับความต้องการของคุณมากที่สุด</p>
+                    <div class="upload-container" id="upload-container">
+                        <input type="file" id="skin-photo" accept="image/*" hidden>
+                        <button class="btn btn-outline" id="upload-btn">
+                            <span>เริ่มการประเมิน (อัปโหลดรูปภาพ)</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
+                        </button>
+                        <p class="upload-hint">ข้อมูลของคุณจะถูกเก็บเป็นความลับสุดยอด</p>
+                    </div>
+                    
+                    <div id="analysis-result" class="analysis-result hidden">
+                        <div class="loader"></div>
+                        <div class="result-content hidden">
+                            <h4>ผลวิเคราะห์เบื้องต้น</h4>
+                            <p id="detected-issue">ปัญหาที่พบบ่อย: <strong class="text-primary">ผิวขาดน้ำและมีริ้วรอยเล็กๆ</strong></p>
+                            <div class="recommendation-card">
+                                <h5>ทรีตเมนต์ที่แนะนำ</h5>
+                                <p class="program-title">Premium Stem Cell Booster</p>
+                                <a href="#booking" class="btn btn-primary btn-sm">นัดหมายปรึกษาแพทย์ฟรี</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="split-visual fade-in">
+                    <img src="clinic_procedure_1774772716710.png" alt="การทำทรีตเมนต์คลินิก" style="width:100%; height:100%; object-fit:cover; border-radius:var(--radius-lg); box-shadow:var(--shadow-md);">
+                </div>
+            </div>
+        </section>
+
+        <!-- Doctors Team Section -->
+        <section id="team" class="section bg-light-beige">
+            <div class="section-container">
+                <div class="section-header text-center fade-in-up">
+                    <span class="eyebrow">Medical Aesthetics</span>
+                    <h2>ทีมแพทย์ผู้เชี่ยวชาญ</h2>
+                    <p class="text-center" style="max-width: 600px; margin: 0 auto;">แพทย์ทุกท่านผ่านการรับรองและมีประสบการณ์สูงด้านผิวพรรณและศาสตร์ชะลอวัย (Anti-Aging)</p>
+                </div>
+                <div class="team-grid">
+                    <div class="team-member fade-in-up">
+                        <img src="doctor_female_1774773126340.png" class="team-img" alt="พญ. สมมติ">
+                        <h4>พญ. สมมติ นามสกุล</h4>
+                        <p>ผู้เชี่ยวชาญด้านเวชศาสตร์ชะลอวัย สเต็มเซลล์</p>
+                    </div>
+                    <div class="team-member fade-in-up">
+                        <img src="doctor_male_1774773222551.png" class="team-img" alt="นพ. ทดสอบ">
+                        <h4>นพ. ทดสอบ นามสกุล</h4>
+                        <p>ผู้เชี่ยวชาญด้านการปรับรูปหน้าและเลเซอร์</p>
+                    </div>
+                    <div class="team-member fade-in-up">
+                        <img src="doctor_female_1774773126340.png" class="team-img" alt="พญ. ตัวอย่าง" style="transform: scaleX(-1);">
+                        <h4>พญ. ตัวอย่าง นามสกุล</h4>
+                        <p>แพทย์เฉพาะทางด้านผิวหนัง (Dermatologist)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonial Section -->
+        <section id="reviews" class="section bg-white">
+            <div class="section-container">
+                <div class="section-header text-center fade-in-up">
+                    <span class="eyebrow">Real Results</span>
+                    <h2>ความประทับใจจากลูกค้าของเรา</h2>
+                </div>
+                <div class="testimonial-slider fade-in-up">
+                    <div class="testimonial-card">
+                        <p>"หลังจากทำสเต็มเซลล์ที่นี่ ผิวหน้าดีขึ้นมาก รอยสิวหาย และดูเด็กลงจนเพื่อนทัก คุณหมอให้คำแนะนำดีมากค่ะ ไม่รู้สึกโดนยัดเยียดคอร์สเลย"</p>
+                        <div class="author">
+                            <img src="patient_glow_1774773305619.png" class="author-img" alt="Reviewer" style="object-fit:cover;">
+                            <div class="author-info">
+                                <h5>คุณพลอย</h5>
+                                <p>ลูกค้าประจำ (Stem Cell Program)</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"ตอนแรกกังวลมากเรื่องฝ้า แต่พอมาประเมินผิวและรักษาที่ about skin ตอนนี้หน้าใสขึ้นแล้ว คลินิกสะอาด หรูหรา เป็นส่วนตัวสุดๆ"</p>
+                        <div class="author">
+                            <img src="patient_glow_1774773305619.png" class="author-img" alt="Reviewer" style="object-fit:cover;">
+                            <div class="author-info">
+                                <h5>คุณณัฐ</h5>
+                                <p>ลูกค้าประจำ (Laser & Skincare)</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"ประทับใจตั้งแต่การตรวจผิวด้วย AI เลยค่ะ ทำให้รู้ว่ารากปัญหาผิวเราคืออะไร รักษาตรงจุด ทำ Filler ออกมาดูเป็นธรรมชาติมาก ชอบมาก"</p>
+                        <div class="author">
+                            <div class="author-img"></div>
+                            <div class="author-info">
+                                <h5>คุณเจน</h5>
+                                <p>ลูกค้าประจำ (Facial Design)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="section bg-nude">
+            <div class="section-container">
+                <div class="section-header text-center fade-in-up">
+                    <span class="eyebrow">Questions & Answers</span>
+                    <h2>คำถามที่พบบ่อย</h2>
+                </div>
+                <div class="faq-container fade-in-up">
+                    <div class="faq-item">
+                        <div class="faq-question">การรักษาด้วยสเต็มเซลล์ใช้เวลาเห็นผลนานแค่ไหน?</div>
+                        <div class="faq-answer">โดยทั่วไปจะเริ่มสัมผัสผลลัพธ์ว่าผิวดูฟูและชุ่มชื้นขึ้นได้ภายใน 1-2 สัปดาห์ และจะเห็นผลอย่างชัดเจนที่ประมาณ 1 เดือนขึ้นไป ทั้งนี้ขึ้นอยู่กับสภาพผิวเดิมครับ</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">คลินิกรับปรึกษาทางออนไลน์ฟรีหรือไม่?</div>
+                        <div class="faq-answer">คุณสามารถใช้ระบบประเมินผิว AI บนเว็บไซต์ หรือส่งภาพเข้า Line OA เพื่อให้ทีมแพทย์ประเมินเบื้องต้นได้ฟรี ไม่มีค่าใช้จ่ายครับ</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">เดินทางมาคลินิกอย่างไร? มีที่จอดรถไหม?</div>
+                        <div class="faq-answer">คลินิกมีที่จอดรถส่วนตัวรองรับลูกค้าอย่างเพียงพอ โดยคุณสามารถค้นหาพิกัด 'about skin clinic' บน Google Maps ได้เลยครับ</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="booking" class="footer bg-charcoal text-white">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h2>about skin.</h2>
+                <p>The Art of Timeless Beauty.<br>เพราะผิวสวยคือศิลปะที่คุณสร้างได้</p>
+                <div style="margin-top: 1.5rem;">
+                    <!-- Social Icons placeholders -->
+                    <span style="font-size: 1.5rem; margin-right: 1rem;">📱</span>
+                    <span style="font-size: 1.5rem; margin-right: 1rem;">🟩</span>
+                    <span style="font-size: 1.5rem;">📷</span>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>บริการ & เมนู</h4>
+                <a href="#services">ทรีตเมนต์ดูแลผิว</a>
+                <a href="#services">เวชศาสตร์ชะลอวัย (Stem Cell)</a>
+                <a href="#team">ทีมแพทย์เฉพาะทาง</a>
+                <a href="#reviews">รีวิวจากลูกค้า</a>
+            </div>
+            <div class="footer-contact">
+                <h4>ติดต่อและนัดหมาย</h4>
+                <p><strong>สถานที่:</strong> [ใส่ที่อยู่คลินิกของคุณที่นี่ เช่น ทองหล่อ ซอย 10]</p>
+                <p><strong>เวลาทำการ:</strong> จันทร์ - อาทิตย์ (11.00 น. - 20.00 น.)</p>
+                <p><strong>โทรศัพท์:</strong> 02-XXX-XXXX</p>
+                <p><strong>LINE Official:</strong> @aboutskin</p>
+                <a href="#" class="btn btn-outline" style="border-color: white; color: white; margin-top: 1rem;">เพิ่มเพื่อน LINE เพื่อคุยปรึกษา</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 about skin clinic. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
